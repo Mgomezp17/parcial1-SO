@@ -48,11 +48,11 @@ make run
 
 Comandos: `listar`, `leer <archivo>`, `tiempo`, `calc <num1> <op> <num2>`, `ayuda`, `salir`.
 
-## Pruebas
+<!-- ## Pruebas
 
 ```bash
 ./tests/test_runner.sh
-```
+``` -->
 
 ## Documentación
 
